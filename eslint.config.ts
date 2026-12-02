@@ -2,7 +2,7 @@ import { eslintConfig } from '@kitschpatrol/eslint-config'
 
 export default eslintConfig(
 	{
-		ignores: ['examples/Note Splitter Demo Vault/**', '**/changelog.md'],
+		ignores: ['examples/Note Splitter Demo Vault/**'],
 		ts: {
 			overrides: {
 				'jsdoc/require-jsdoc': 'off',
