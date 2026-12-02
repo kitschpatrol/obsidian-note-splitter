@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-note-splitter",
-	"version": "2.0.0",
+	"version": "2.0.1",
 	"private": true,
 	"description": "Obsidian plugin to split one note into many based on a delimiter.",
 	"keywords": [

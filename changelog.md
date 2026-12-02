@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [2.0.1] - 2026-12-02
+
+### Documentation
+
+- Add a changelog covering earlier releases and update the README’s contributing section to link to it, explain how it is maintained, and simplify the guidance on unsolicited pull requests.
+
+### Maintenance
+
+- Run `chagent` 0.8 during `pnpm release` to include changelog entries in release commits, and update the GitHub release-notes action to v3.
+- Update `@kitschpatrol/shared-config` and the Obsidian type definitions, and remove redundant CSpell, ESLint, and Knip overrides.
+- Update pnpm to 12.25.1 and refresh the GitHub Actions that install pnpm and open automated dependency update pull requests.
+- Remove stale pnpm release-age exemptions and the unused `unrs-resolver` build approval.
+
 ## [2.0.0] - 2026-11-03
 
 No notable changes.
@@ -55,3 +70,4 @@ No notable changes.
 [1.0.0]: https://github.com/kitschpatrol/obsidian-note-splitter/releases/tag/1.0.0
 [1.3.0]: https://github.com/kitschpatrol/obsidian-note-splitter/compare/1.0.0...1.3.0
 [2.0.0]: https://github.com/kitschpatrol/obsidian-note-splitter/compare/1.3.0...2.0.0
+[2.0.1]: https://github.com/kitschpatrol/obsidian-note-splitter/compare/2.0.0...2.0.1
