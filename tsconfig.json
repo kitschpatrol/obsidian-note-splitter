@@ -1,9 +1,12 @@
 {
 	"extends": "@kitschpatrol/typescript-config",
 	"compilerOptions": {
+		// Match the ES2018 target in scripts/build.ts for the plugin's Obsidian minimum.
 		"target": "es2018",
+		// Limit standard library types to ES2024, below the shared ES2025 default, to avoid newer runtime APIs.
 		"lib": ["es2024", "DOM"],
 		"types": ["node"],
+		// Redundant for TypeScript 6, but esbuild reads it to emit "use strict" in the bundle.
 		"strict": true
 	}
 }
