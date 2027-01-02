@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [2.0.2] - 2027-01-01
+
+### Documentation
+
+- Explain the ES2018 target, ES2024 library types, and explicit `strict` setting for esbuild in `tsconfig.json`.
+
+### Maintenance
+
+- Update pnpm to 12.31.0 and refresh `@kitschpatrol/chagent`, `@kitschpatrol/shared-config`, `chokidar`, and `tsx`.
+- Update `actions/setup-node` to v7.2.0 and refresh the GitHub Actions for releases, fork maintenance, repository metadata synchronization, and automated dependency updates.
+- Remove the redundant `jsdoc/require-jsdoc` ESLint override and update the copyright year in `LICENSE` to 2027 to satisfy repository lint checks.
+
 ## [2.0.1] - 2026-12-02
 
 ### Documentation
@@ -71,3 +83,4 @@ No notable changes.
 [1.3.0]: https://github.com/kitschpatrol/obsidian-note-splitter/compare/1.0.0...1.3.0
 [2.0.0]: https://github.com/kitschpatrol/obsidian-note-splitter/compare/1.3.0...2.0.0
 [2.0.1]: https://github.com/kitschpatrol/obsidian-note-splitter/compare/2.0.0...2.0.1
+[2.0.2]: https://github.com/kitschpatrol/obsidian-note-splitter/compare/2.0.1...2.0.2
