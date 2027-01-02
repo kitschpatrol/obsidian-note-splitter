@@ -5,7 +5,6 @@ export default eslintConfig(
 		ignores: ['examples/Note Splitter Demo Vault/**'],
 		ts: {
 			overrides: {
-				'jsdoc/require-jsdoc': 'off',
 				'no-new': 'off',
 				'perfectionist/sort-classes': 'off',
 			},
